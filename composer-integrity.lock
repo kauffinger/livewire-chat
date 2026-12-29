@@ -512,6 +512,13 @@
             }
         },
         "livewire/livewire": {
+            "v4.4.14": {
+                "sha256": "7e711911ef792b681e8a99fd70c848115493274c4c70adca03beeda7d58124ce",
+                "sourceReference": "bc405ddd36eea5f08a60113ea79d3030ba3b9911",
+                "sourceUrl": "https://github.com/livewire/livewire.git",
+                "distUrl": "https://api.github.com/repos/livewire/livewire/zipball/bc405ddd36eea5f08a60113ea79d3030ba3b9911",
+                "firstSeenAt": "2026-12-29T10:27:53+00:00"
+            },
             "v4.4.8": {
                 "sha256": "190f65e7f49b9870468df64875a0f6bc3001a5a33f8105a77d7c2d129442115a",
                 "sourceReference": "8d7f8fc6138274a2f3384c9db354ca012215a259",
